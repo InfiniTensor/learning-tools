@@ -1,9 +1,9 @@
 [submodule "exercises/learning-lm-rs"]
 	path = exercises/learning-lm-rs
-	url = https://github.com/wawahejun/learning-lm-rs
+	url = https://github.com/SkyHigh-achieving/learning-lm-rs.git
 [submodule "exercises/rustlings"]
 	path = exercises/rustlings
 	url = https://github.com/wawahejun/rustlings-completed-version
 [submodule "exercises/learning-cxx"]
 	path = exercises/learning-cxx
-	url = https://github.com/wawahejun/learning-cxx
+	url = https://github.com/user/learning-cxx.git
